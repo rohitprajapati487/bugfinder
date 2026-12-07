@@ -1,31 +1,36 @@
 [build-system]
-requires = ["setuptools>=68", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "bugfinder"
-version = "1.0.0"
+version = "1.1.0"
 description = "Ethical web security scanner with passive, active, and browser checks plus HTML, JSON, and Markdown reports."
 readme = "README.md"
-requires-python = ">=3.9"
-license = { text = "MIT" }
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
 authors = [
   { name = "Rohit Prajapati" }
 ]
 keywords = ["security", "bug-bounty", "scanner", "reconnaissance", "web-security"]
 classifiers = [
   "Programming Language :: Python :: 3",
-  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
   "Operating System :: OS Independent",
   "Topic :: Security",
 ]
 dependencies = [
-  "requests>=2.31.0",
-  "beautifulsoup4>=4.12.0",
+  "requests>=2.34.2",
+  "beautifulsoup4>=4.15.0",
 ]
 
 [project.optional-dependencies]
-browser = ["playwright>=1.40.0"]
+browser = ["playwright>=1.65.3"]
 
 [project.scripts]
 bugfinder = "bugfinder.cli:main"

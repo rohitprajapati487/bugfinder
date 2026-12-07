@@ -39,6 +39,8 @@ bugfinder http://127.0.0.1:8767/ \
 
 ## Installation
 
+Requires Python 3.11 or newer.
+
 ```bash
 git clone https://github.com/rohitprajapati487/bugfinder.git
 cd bugfinder
